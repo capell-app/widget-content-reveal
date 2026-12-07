@@ -46,6 +46,9 @@
             "class": "Capell\\WidgetContentReveal\\WidgetContentRevealContribution"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
