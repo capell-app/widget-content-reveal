@@ -2,7 +2,7 @@
     "name": "capell-app/widget-content-reveal",
     "description": "Teaser card widget for Capell pages whose buttons open another part of the same page in a pop-up or side panel. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",
